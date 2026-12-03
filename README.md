@@ -38,8 +38,8 @@ pull request, and the web editor.
    its passing check. Mention the debug mode alert as a prioritisation example. Do not merge the fix.
 4. **Push protection (1 min).** In the web editor, paste a Stripe `sk_test_` key and show the block.
    Click Cancel. Never allow the secret and never use a real one. Do not keep the string in the repository.
-5. **Close (1 min).** Name the next steps: warn-only code scanning first, then branch protection that
-   requires the CodeQL check. `SECURITY.md` and private vulnerability reporting are already added.
+5. **Close (1 min).** Name the next steps: visibility-first code scanning first, then a ruleset that
+   requires code-scanning results. `SECURITY.md` and private vulnerability reporting are already added.
 
 ## Backup if the live demo fails
 
