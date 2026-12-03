@@ -20,8 +20,11 @@ def get_db():
 def user():
     name = request.args.get("name", "")
     db = get_db()
-    # Fixed: a parameterized query keeps user input out of the SQL statement.
-    rows = db.execute("SELECT id, name, email FROM users WHERE name = ?", (name,)).fetchall()
+    rows = db.execute(
+"SELECT id, name, email FROM users WHERE name = ?",
+(name,)
+).fetchall()
+
     return {"users": rows}
 
 
